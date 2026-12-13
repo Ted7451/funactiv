@@ -1,0 +1,3 @@
+# Demo ortamı — yayına almadan önce yeniden değerlendir.
+User-agent: *
+Disallow: /

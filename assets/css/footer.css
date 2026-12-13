@@ -1,0 +1,26 @@
+/* Fun Active V1.4 — ortak alt bilgi */
+.fa-footer{background:var(--fa-secondary);color:var(--fa-white);margin-top:2rem}
+.fa-footer h2{color:var(--fa-white);font-size:22px;margin-bottom:1rem}
+.fa-footer a,.fa-footer button:not(.fa-btn-primary){color:var(--fa-white)}
+.fa-footer a:hover,.fa-footer button:not(.fa-btn-primary):hover{color:var(--fa-accent);text-decoration:underline}
+.fa-footer :focus-visible{outline:3px solid var(--fa-accent);outline-offset:3px}
+.fa-footer-benefits{background:var(--fa-white);color:var(--fa-secondary);border-top:1px solid var(--fa-border);padding:28px 0}
+.fa-benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.fa-benefit-grid>div{display:grid;grid-template-columns:42px 1fr;align-items:center;column-gap:12px}
+.fa-benefit-grid i{grid-row:span 2;font-size:30px;color:var(--fa-secondary)}
+.fa-benefit-grid span{font-size:13px;color:var(--fa-muted)}
+.fa-newsletter{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:36px 0;border-bottom:1px solid #ffffff35;align-items:center}
+.fa-newsletter p{margin:0}.fa-newsletter-form label{display:block;font-size:13px;margin-bottom:6px}
+.fa-newsletter-fields{display:flex;gap:8px}.fa-newsletter-fields input{min-width:0;flex:1;border:1px solid var(--fa-border);border-radius:var(--fa-radius-pill);padding:12px 16px;background:white;color:var(--fa-text)}
+.fa-footer-note{font-size:13px;margin-top:8px!important;color:#e8e4de}
+.fa-footer-grid{display:grid;grid-template-columns:1.2fr 1.2fr 1fr 1fr;gap:32px;padding:40px 0 16px}
+.fa-footer-grid ul{list-style:none;padding:0;margin:0}.fa-footer-grid li{margin-bottom:8px}
+.fa-footer-grid button,.fa-social button{background:none;border:0;padding:0;text-align:left;font:inherit;cursor:pointer}
+.fa-footer-brand{display:inline-flex;align-items:center;gap:10px;font:700 30px var(--fa-font-heading);margin-bottom:12px}
+.fa-social{display:flex;gap:12px}.fa-social button{border:1px solid #ffffff65;border-radius:50%;width:44px;height:44px;text-align:center}
+.fa-footer-status{color:var(--fa-accent);margin:0}.fa-footer-status:not(:empty){padding:12px 0}
+.fa-footer-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid #ffffff35;padding:20px 0;font-size:13px}
+@media(max-width:991.98px){.fa-footer-grid{grid-template-columns:repeat(2,1fr)}.fa-newsletter{grid-template-columns:1fr}}
+@media(max-width:575.98px){.fa-benefit-grid,.fa-footer-grid{grid-template-columns:1fr}.fa-newsletter-fields{flex-direction:column}.fa-footer-bottom{flex-direction:column}.fa-footer-grid{gap:24px}}
+
+.fa-social{flex-wrap:wrap;gap:8px}.fa-social a,.fa-social button{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #ffffff65;border-radius:50%;font-size:19px;text-decoration:none}.fa-social a:hover,.fa-social button:hover{background:#ffffff18;text-decoration:none}

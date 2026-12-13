@@ -1,0 +1,7 @@
+/* GLOBAL LAYOUT */
+.fa-container { width: 100%; max-width: var(--fa-container-width); margin-inline: auto; padding-inline: 16px; }
+.fa-section { padding-block: var(--fa-space-7); }
+.fa-section-white { background-color: var(--fa-white); }
+.fa-section-cream { background-color: var(--fa-background); }
+.fa-section-dark { background-color: var(--fa-secondary); color: var(--fa-white); }
+.fa-section-dark h1,.fa-section-dark h2,.fa-section-dark h3 { color: var(--fa-white); }

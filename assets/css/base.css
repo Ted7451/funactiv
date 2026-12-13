@@ -1,0 +1,15 @@
+/* BASE STYLES */
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; font-family: var(--fa-font-body); font-size: var(--fa-font-body-size); line-height: 1.6; color: var(--fa-text); background-color: var(--fa-background); }
+h1,h2,h3,h4,h5,h6 { font-family: var(--fa-font-heading); font-weight: 700; color: var(--fa-secondary); margin-top: 0; }
+h1 { font-size: var(--fa-font-h1); line-height: 1.2; }
+h2 { font-size: var(--fa-font-h2); line-height: 1.25; }
+h3 { font-size: var(--fa-font-h3); line-height: 1.3; }
+a { color: var(--fa-secondary); text-decoration: none; transition: var(--fa-transition); }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; }
+button,input,select,textarea { font-family: inherit; }
+:focus-visible { outline: 3px solid var(--fa-secondary); outline-offset: 4px; }
+::selection { background-color: var(--fa-accent); color: var(--fa-secondary); }
+.brand-fun { color: var(--fa-primary); font-weight: 700; }
+.brand-active { color: var(--fa-secondary); font-weight: 700; }

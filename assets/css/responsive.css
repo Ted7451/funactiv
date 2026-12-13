@@ -1,0 +1,4 @@
+/* RESPONSIVE STYLES */
+@media (max-width: 991.98px) { :root { --fa-font-h1: 36px; --fa-font-h2: 28px; } }
+@media (max-width: 575.98px) { :root { --fa-font-h1: 30px; --fa-font-h2: 24px; --fa-font-h3: 20px; } .fa-section { padding-block: var(--fa-space-5); } }
+@media (prefers-reduced-motion: reduce) { *,*::before,*::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
